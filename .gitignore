@@ -396,3 +396,55 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# =========================
+# Unreal Engine
+# =========================
+
+# Build results
+Binaries/
+Build/
+DerivedDataCache/
+
+# Intermediate files
+Intermediate/
+Saved/
+
+# Unreal Engine generated files
+*.sln
+*.xcodeproj
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+*.VC.db
+*.VC.opendb
+
+# Rider / VSCode / VS
+.vscode/
+.idea/
+.vs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Crash reports
+CrashReportClient/
+
+# =========================
+# Plugins
+# =========================
+
+# プラグインのビルド生成物は無視
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# =========================
+# Packaging / Cooking
+# =========================
+Saved/StagedBuilds/
